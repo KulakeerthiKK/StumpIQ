@@ -1,0 +1,6 @@
+.env
+atlas-credentials*
+__pycache__/
+*.pyc
+.venv/
+venv/
